@@ -13,7 +13,7 @@ export function Navbar() {
     { href: "/", label: "demo" },
     { href: "/examples", label: "examples" },
     { href: "/install", label: "install" },
-    { href: "https://github.com/bryantleft/tw-border", label: "github", external: true },
+    { href: "https://github.com/bruhs-dev/tw-border", label: "github", external: true },
   ];
 
   return (

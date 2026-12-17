@@ -11,13 +11,13 @@
     "tailwind",
     "tailwindcss"
   ],
-  "homepage": "https://github.com/bryantleft/tw-border#readme",
+  "homepage": "https://github.com/bruhs-dev/tw-border#readme",
   "bugs": {
-    "url": "https://github.com/bryantleft/tw-border/issues"
+    "url": "https://github.com/bruhs-dev/tw-border/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/bryantleft/tw-border.git"
+    "url": "https://github.com/bruhs-dev/tw-border.git"
   },
   "license": "MIT",
   "author": {

@@ -124,7 +124,7 @@ export default function InstallPage() {
 
           <section className="pt-8 border-t border-neutral-200 dark:border-neutral-800">
             <a
-              href="https://github.com/bryantleft/tw-border"
+              href="https://github.com/bruhs-dev/tw-border"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 text-neutral-700 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-neutral-100 transition-colors"
